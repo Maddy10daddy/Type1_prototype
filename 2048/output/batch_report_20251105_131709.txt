@@ -1,0 +1,24 @@
+BATCH PROCESSING REPORT
+======================================================================
+
+Date: 2025-11-05 13:17:09
+Total Processed: 2
+Successful: 2
+Failed: 0
+Total Duration: 22.1s
+
+DETAILED RESULTS
+----------------------------------------------------------------------
+
+1. sample_question.md
+   Status: SUCCESS
+   Score: 9.0/10
+   Iterations: 1
+   Duration: 9.9s
+
+2. samples_question2.md
+   Status: SUCCESS
+   Score: 9.0/10
+   Iterations: 1
+   Duration: 10.2s
+
